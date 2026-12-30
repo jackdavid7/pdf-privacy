@@ -1,0 +1,47 @@
+From: Riley Example <riley@example.com>
+To: Morgan A. Sample <morgan.sample@example.com>
+Subject: Your account details
+Date: Wed, 16 Dec 2026 09:30:00 +0000
+Message-ID: <sample-0001@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2446187171868112346=="
+
+--===============2446187171868112346==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Morgan,
+
+Here are the details we have on file. Please check them and reply if anything=
+ is wrong.
+
+Name: Morgan A. Sample
+Address: 742 Harbor View Lane, Apt 3B, Lakeside, WA 98000
+Phone: (206) 555-0142
+Social Security number: 219-09-9999
+Bank routing number: 123456780
+Bank account number: 0045 7781 2290
+
+Thanks,
+Riley Example
+Harborline Consulting
+(206) 555-0110
+
+This is a made-up sample email. No real people.
+
+--===============2446187171868112346==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hi Morgan,</p><p>&nbsp;</p><p>Here are the details we have on =
+file. Please check them and reply if anything is wrong.</p><p>&nbsp;</p><p>Na=
+me: Morgan A. Sample</p><p>Address: 742 Harbor View Lane, Apt 3B, Lakeside, W=
+A 98000</p><p>Phone: (206) 555-0142</p><p>Social Security number: 219-09-9999=
+</p><p>Bank routing number: 123456780</p><p>Bank account number: 0045 7781 22=
+90</p><p>&nbsp;</p><p>Thanks,</p><p>Riley Example</p><p>Harborline Consulting=
+</p><p>(206) 555-0110</p><p>&nbsp;</p><p>This is a made-up sample email. No r=
+eal people.</p><p>&nbsp;</p></body></html>
+
+--===============2446187171868112346==--
